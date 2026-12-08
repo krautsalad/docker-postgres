@@ -1,4 +1,4 @@
-FROM postgres:18.4-alpine
+FROM postgres:18.7-alpine
 
 USER root
 
